@@ -168,7 +168,7 @@ However, the main decision pivot is Complexity vs RTO, for a lot of customers, t
 
 ## 5.1. Note! Azure DNS Private Zones are a global resource
 
-The benefits highlighted by "regional split brain" use of Azure Private DNS Zones for Azure Private link, are **not** a recommendation to abandon/forget the Global nature  Azure DNS Private Zones as an Azure resource in their entirety. In fact, for your own services (where you are using Azure DNS Private Zones for an internal forward lookup zone) the right approach _is_ normally to use a global zone. This is because, normally, the IP address (A record) returned by DNS, represents the destination of the service you are trying to access. The reason this fundamentally differs for Azure Private Link, is  that the IP address (A record) returned by DNS represents only the location of the Private Endpoint (PE), _not_ the destination/location of the finale PaaS service to be accessed.
+The benefits highlighted by "regional split brain" use of Azure Private DNS Zones for Azure Private link, are **not** a recommendation to abandon/forget the Global nature  Azure DNS Private Zones as an Azure resource in their entirety. In fact, for your own services (where you are using Azure DNS Private Zones for an internal forward lookup zone) the right approach _is_ normally to use a global zone. This is because, normally, the IP address (A record) returned by DNS, represents the destination of the service you are trying to access. The reason this fundamentally differs for Azure Private Link, is that the IP address (A record) returned by DNS represents only the location of the Private Endpoint (PE), _not_ the destination/location of the final PaaS service to be accessed.
 
 # 6. Appendix A - Hybrid forwarding and multi-region Private Link considerations when accessing from On-Premises
 
@@ -222,7 +222,7 @@ With a single global Azure DNS Private Zone, even if A forwards to D (due to the
 
 # 7. Contributors
 
-Many internal Microsoft FTE were consulted during not only the creation of this document, but the simple observation that a discussion on this topic was needed. In fact, there was probably over 30 such conversations, and any effort to name everyone, would no doubt miss someones valuable input. Therefore I would like to thank all colleagues in GBB, CSU, CAE, FastTrack and the Product Groups for their support with this work.
+Many Microsoft colleagues were consulted during not only the creation of this document, but the simple observation that a discussion on this topic was needed. In fact, there were over 30 such conversations, and any effort to name everyone would no doubt miss someone's valuable input. Therefore I would like to thank all colleagues across Microsoft engineering and customer-facing teams for their support with this work.
 
 
 
